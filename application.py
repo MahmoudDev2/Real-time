@@ -222,8 +222,8 @@ def classify(features):
     proba_risk = sum(list(proba[0,1:]))
     if proba_risk >0.8: risk = ["<p style=\"color:red;\">Very High</p>"]
     elif proba_risk >0.6: risk = ["<p style=\"color:orangered;\">High</p>"]
-    if proba_risk >0.4: risk = ["<p style=\"color:orange;\">Medium</p>"]
-    if proba_risk >0.2: risk = ["<p style=\"color:green;\">Low</p>"]
+    elif proba_risk >0.4: risk = ["<p style=\"color:orange;\">Medium</p>"]
+    elif proba_risk >0.2: risk = ["<p style=\"color:green;\">Low</p>"]
     else: risk = ["<p style=\"color:limegreen;\">Minimal</p>"]
 
     # x = K.process(features[0])
